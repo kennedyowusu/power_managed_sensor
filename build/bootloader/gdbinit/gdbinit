@@ -1,0 +1,2 @@
+source /Users/kennedyowusu/Codes/iot/power_managed_sensor/build/bootloader/gdbinit/symbols
+source /Users/kennedyowusu/Codes/iot/power_managed_sensor/build/bootloader/gdbinit/connect
